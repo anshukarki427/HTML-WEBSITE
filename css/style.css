@@ -168,6 +168,40 @@ summary:focus {
   text-align: center;
 }
 
+.spaced-top {
+  margin-top: 32px;
+}
+
+/* Gentle motion on interactive elements (switched off below for reduced-motion users) */
+.btn,
+.card,
+.card-photo,
+.quick-link,
+.event-card,
+.filter-btn,
+.text-size-btn,
+.theme-btn,
+.menu-btn,
+.main-nav a,
+.day-btn {
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease,
+              box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+  }
+}
+
 .site-header {
   background-color: var(--night);
   position: sticky;
@@ -306,6 +340,12 @@ summary:focus {
 .btn:hover {
   color: #ffffff;
   box-shadow: 0 6px 14px rgba(199, 58, 74, 0.35);
+  transform: translateY(-2px);
+}
+
+.btn:active {
+  transform: translateY(0);
+  box-shadow: none;
 }
 
 .btn-amber {
@@ -362,6 +402,20 @@ summary:focus {
   padding: 48px 0;
 }
 
+/* Soft amber "lantern glow" behind the hero content */
+.hero::before {
+  content: "";
+  position: absolute;
+  top: -120px;
+  right: -120px;
+  width: 420px;
+  height: 420px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 182, 39, 0.28) 0%, rgba(255, 182, 39, 0) 70%);
+  pointer-events: none;
+  z-index: 1;
+}
+
 .hero-inner {
   display: flex;
   flex-direction: column;
@@ -411,6 +465,7 @@ summary:focus {
   object-fit: cover;
   border-radius: 26px;
   border: 5px solid var(--amber);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
 }
 
 .section {
@@ -507,9 +562,18 @@ body.warm .breadcrumb a {
   text-decoration: none;
 }
 
+.quick-link::after {
+  content: "\2192";
+  margin-left: auto;
+  font-size: 1.3em;
+  color: var(--coral-text);
+}
+
 .quick-link:hover {
   border-color: var(--amber);
   color: var(--heading);
+  box-shadow: 0 8px 20px rgba(27, 31, 59, 0.1);
+  transform: translateY(-3px);
 }
 
 .stats {
@@ -522,6 +586,7 @@ body.warm .breadcrumb a {
   background-color: var(--box);
   color: #ffffff;
   border-radius: 20px;
+  border-top: 5px solid var(--amber);
   padding: 24px 12px;
   text-align: center;
 }
@@ -562,6 +627,12 @@ body.warm .breadcrumb a {
 
 .card:hover {
   box-shadow: 0 12px 24px rgba(27, 31, 59, 0.12);
+  border-color: var(--amber);
+  transform: translateY(-4px);
+}
+
+.card:hover .card-photo {
+  transform: scale(1.04);
 }
 
 .card-photo {
@@ -848,6 +919,11 @@ body.warm .breadcrumb a {
   border-radius: 22px;
   padding: 20px;
   margin-bottom: 16px;
+}
+
+.event-card:hover {
+  border-color: var(--amber);
+  box-shadow: 0 8px 20px rgba(27, 31, 59, 0.08);
 }
 
 .event-date {
@@ -1346,6 +1422,10 @@ summary {
   .quick-link {
     flex-direction: column;
     text-align: center;
+  }
+
+  .quick-link::after {
+    margin-left: 0;
   }
 
   .events-layout {
