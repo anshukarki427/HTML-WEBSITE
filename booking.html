@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Book a free place on an event at Calm Mind Hub, Hackney, London.">
+  <title>Book a place | Calm Mind Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">
+        <span class="logo-name">Calm Mind Hub<span class="logo-small">Hackney, London</span></span>
+      </a>
+      <div class="header-buttons">
+        <button class="text-size-btn" id="text-size-btn" type="button" aria-pressed="false">A+<span class="sr-only"> Make text bigger</span></button>
+        <button class="theme-btn" id="theme-btn" type="button" title="Change colour theme: Light, Dark or Warm"><span class="sr-only">Colour theme: </span><span id="theme-name">Light</span></button>
+        <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="main-nav">
+          <span class="bars" aria-hidden="true"><span></span><span></span><span></span></span> Menu
+        </button>
+      </div>
+      <nav class="main-nav" id="main-nav" aria-label="Main menu">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="booking.html" class="current" aria-current="page">Book a place</a></li>
+          <li><a href="news.html">Stories</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="page-banner">
+      <img class="banner-photo" src="images/banner-booking.jpg" alt="">
+      <div class="container">
+        <p class="breadcrumb"><a href="index.html">Home</a> › <a href="events.html">Events</a> › Book a place</p>
+        <h1>Book your place</h1>
+        <p>Just 3 short steps. You can go back and change your answers at any time.</p>
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="container">
+
+        <ol class="progress" id="progress">
+          <li id="progress-1" class="active"><span class="number">1</span>Choose event</li>
+          <li id="progress-2"><span class="number">2</span>Your details</li>
+          <li id="progress-3"><span class="number">3</span>Check and confirm</li>
+        </ol>
+
+        <div class="form-box">
+          <form id="booking-form" novalidate>
+
+            <div class="step show" id="step-1">
+              <h2 tabindex="-1">Step 1 of 3: Choose your event</h2>
+              <div class="form-group">
+                <label for="event-choice">Which event would you like to go to? <span class="star-required">*</span></label>
+                <select id="event-choice" aria-describedby="event-choice-error">
+                  <option value="">-- Please choose an event --</option>
+                  <option value="walk-dec">5 Dec – Lantern Walk: Riverside Loop</option>
+                  <option value="worries-dec">8 Dec – Untangle Your Worries</option>
+                  <option value="lanterns-dec">12 Dec – Paper Lantern Making for Families</option>
+                  <option value="tech-dec">15 Dec – Tech Tea Club</option>
+                  <option value="stretch-dec">17 Dec – Moonlight Stretch (chair yoga)</option>
+                  <option value="feast-dec">19 Dec – The Long Table Winter Feast</option>
+                  <option value="carers-jan">7 Jan – Ember Circle for Carers</option>
+                  <option value="journal-jan">12 Jan – Fresh Start Journal Workshop</option>
+                  <option value="kitchen-jan">16 Jan – Hearth Kitchen: Five-Pound Feasts</option>
+                  <option value="walk-jan">23 Jan – Lantern Walk: Hackney Marshes</option>
+                  <option value="youth-jan">27 Jan – Spark Youth Night (ages 13–18)</option>
+                </select>
+                <span class="error-text" id="event-choice-error"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="people">How many people are coming? <span class="star-required">*</span></label>
+                <span class="hint" id="people-hint">Include yourself. You can book up to 6 places.</span>
+                <select id="people" aria-describedby="people-hint">
+                  <option>1</option>
+                  <option>2</option>
+                  <option>3</option>
+                  <option>4</option>
+                  <option>5</option>
+                  <option>6</option>
+                </select>
+              </div>
+
+              <div class="form-buttons">
+                <a class="btn btn-outline" href="events.html">Cancel</a>
+                <button type="button" class="btn" id="step1-next">Next step →</button>
+              </div>
+            </div>
+
+            <div class="step" id="step-2">
+              <h2 tabindex="-1">Step 2 of 3: Your details</h2>
+              <p class="hint">Questions with a <span class="star-required">*</span> must be answered.</p>
+
+              <div class="two-columns">
+                <div class="form-group">
+                  <label for="first-name">First name <span class="star-required">*</span></label>
+                  <input type="text" id="first-name" autocomplete="given-name" aria-describedby="first-name-error">
+                  <span class="error-text" id="first-name-error"></span>
+                </div>
+                <div class="form-group">
+                  <label for="last-name">Last name <span class="star-required">*</span></label>
+                  <input type="text" id="last-name" autocomplete="family-name" aria-describedby="last-name-error">
+                  <span class="error-text" id="last-name-error"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email address <span class="star-required">*</span></label>
+                <span class="hint" id="email-hint">We will send your booking details here.</span>
+                <input type="email" id="email" autocomplete="email" aria-describedby="email-hint email-error">
+                <span class="error-text" id="email-error"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="phone">Phone number (optional)</label>
+                <span class="hint" id="phone-hint">We can text you a reminder the day before.</span>
+                <input type="tel" id="phone" autocomplete="tel" aria-describedby="phone-hint phone-error">
+                <span class="error-text" id="phone-error"></span>
+              </div>
+
+              <fieldset>
+                <legend>Do you need any help to join in? (optional)</legend>
+                <label class="choice"><input type="checkbox" name="needs" value="Step-free access"> Step-free access</label>
+                <label class="choice"><input type="checkbox" name="needs" value="Hearing loop"> Hearing loop</label>
+                <label class="choice"><input type="checkbox" name="needs" value="Interpreter"> An interpreter</label>
+                <label class="choice"><input type="checkbox" name="needs" value="A quiet seat"> A quiet seat away from noise</label>
+              </fieldset>
+
+              <fieldset>
+                <legend>How should we contact you?</legend>
+                <label class="choice"><input type="radio" name="contact" value="Email" checked> Email</label>
+                <label class="choice"><input type="radio" name="contact" value="Text message"> Text message</label>
+                <label class="choice"><input type="radio" name="contact" value="Phone call"> Phone call</label>
+              </fieldset>
+
+              <div class="form-buttons">
+                <button type="button" class="btn btn-outline" id="step2-back">← Back</button>
+                <button type="button" class="btn" id="step2-next">Next step →</button>
+              </div>
+            </div>
+
+            <div class="step" id="step-3">
+              <h2 tabindex="-1">Step 3 of 3: Check your answers</h2>
+
+              <table class="summary">
+                <tr><th scope="row">Event</th><td id="check-event"></td></tr>
+                <tr><th scope="row">Number of people</th><td id="check-people"></td></tr>
+                <tr><th scope="row">Name</th><td id="check-name"></td></tr>
+                <tr><th scope="row">Email</th><td id="check-email"></td></tr>
+                <tr><th scope="row">Phone</th><td id="check-phone"></td></tr>
+                <tr><th scope="row">Help needed</th><td id="check-needs"></td></tr>
+                <tr><th scope="row">Contact by</th><td id="check-contact"></td></tr>
+              </table>
+              <p>Something wrong? <button type="button" class="link-btn" id="change-event">Change event</button> or <button type="button" class="link-btn" id="change-details">change your details</button>.</p>
+
+              <div class="form-group">
+                <label class="choice" for="agree">
+                  <input type="checkbox" id="agree" aria-describedby="agree-error">
+                  I agree that Calm Mind Hub can keep my details to manage this booking.
+                </label>
+                <span class="error-text" id="agree-error"></span>
+              </div>
+
+              <div class="form-buttons">
+                <button type="button" class="btn btn-outline" id="step3-back">← Back</button>
+                <button type="submit" class="btn">Confirm booking</button>
+              </div>
+            </div>
+          </form>
+
+          <div class="confirmation" id="confirmation">
+            <h2 tabindex="-1" id="confirm-heading">You're booked in!</h2>
+            <p>Thank you, <strong id="confirm-name"></strong>. We've saved your place at:</p>
+            <p><strong id="confirm-event"></strong></p>
+            <p>Your booking reference is:</p>
+            <span class="reference" id="confirm-reference"></span>
+            <p>A copy has been sent to <strong id="confirm-email"></strong>.<br>
+              <small>(This is a prototype, so no email is really sent.)</small></p>
+            <div class="form-buttons" style="justify-content: center;">
+              <a class="btn" href="events.html">Book another event</a>
+              <a class="btn btn-outline" href="index.html">Back to home</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2>Calm Mind Hub</h2>
+          <p>7 Kestrel Row, Hackney<br>London E8 2CM</p>
+          <p>Mon – Fri: 9am – 7pm<br>Saturday: 10am – 2pm</p>
+        </div>
+        <div>
+          <h2>Explore</h2>
+          <ul>
+            <li><a href="services.html">Our services</a></li>
+            <li><a href="events.html">What's on</a></li>
+            <li><a href="booking.html">Book a place</a></li>
+            <li><a href="news.html">Community stories</a></li>
+            <li><a href="contact.html">Contact us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Talk to us</h2>
+          <p>Phone: <a href="tel:02079460482">020 7946 0482</a><br>
+             Text: <a href="sms:07700900318">07700 900 318</a></p>
+          <p>In an emergency, always call <a href="tel:999">999</a>.</p>
+        </div>
+      </div>
+      <p class="footer-bottom">Calm Mind Hub is a fictional hub created as a student prototype for 505IT HCI and Web Development.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/booking.js"></script>
+</body>
+</html>

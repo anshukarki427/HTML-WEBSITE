@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Calm Mind Hub, Hackney, London, and find urgent support.">
+  <title>Contact | Calm Mind Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">
+        <span class="logo-name">Calm Mind Hub<span class="logo-small">Hackney, London</span></span>
+      </a>
+      <div class="header-buttons">
+        <button class="text-size-btn" id="text-size-btn" type="button" aria-pressed="false">A+<span class="sr-only"> Make text bigger</span></button>
+        <button class="theme-btn" id="theme-btn" type="button" title="Change colour theme: Light, Dark or Warm"><span class="sr-only">Colour theme: </span><span id="theme-name">Light</span></button>
+        <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="main-nav">
+          <span class="bars" aria-hidden="true"><span></span><span></span><span></span></span> Menu
+        </button>
+      </div>
+      <nav class="main-nav" id="main-nav" aria-label="Main menu">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="booking.html">Book a place</a></li>
+          <li><a href="news.html">Stories</a></li>
+          <li><a href="contact.html" class="current" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="page-banner">
+      <img class="banner-photo" src="images/banner-contact.jpg" alt="">
+      <div class="container">
+        <p class="breadcrumb"><a href="index.html">Home</a> › Contact</p>
+        <h1>Contact and support</h1>
+        <p>Call, text, visit or send a message. We reply to every message within 2 working days.</p>
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="container">
+
+        <div class="help-now">
+          <h2>Need help right now?</h2>
+          <p>If someone is in danger, call <a href="tel:999">999</a>.
+             For urgent mental health help, call NHS <a href="tel:111">111</a> and choose option 2,
+             or call Samaritans for free on <a href="tel:116123">116 123</a>, day or night.</p>
+        </div>
+
+        <div class="contact-layout">
+
+          <div>
+            <form class="form-box" id="contact-form" style="margin: 0;" novalidate>
+              <h2>Send us a message</h2>
+              <p class="hint">Questions with a <span class="star-required">*</span> must be answered.</p>
+
+              <div class="form-group">
+                <label for="contact-name">Your name <span class="star-required">*</span></label>
+                <input type="text" id="contact-name" autocomplete="name" aria-describedby="contact-name-error">
+                <span class="error-text" id="contact-name-error"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-email">Email address <span class="star-required">*</span></label>
+                <input type="email" id="contact-email" autocomplete="email" aria-describedby="contact-email-error">
+                <span class="error-text" id="contact-email-error"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-topic">What is it about? <span class="star-required">*</span></label>
+                <select id="contact-topic" aria-describedby="contact-topic-error">
+                  <option value="">-- Please choose --</option>
+                  <option>Finding a service</option>
+                  <option>An event or booking</option>
+                  <option>Volunteering</option>
+                  <option>Feedback about Calm Mind Hub or this website</option>
+                  <option>Something else</option>
+                </select>
+                <span class="error-text" id="contact-topic-error"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message">Your message <span class="star-required">*</span></label>
+                <textarea id="contact-message" aria-describedby="contact-message-error"></textarea>
+                <span class="error-text" id="contact-message-error"></span>
+              </div>
+
+              <button type="submit" class="btn">Send message</button>
+            </form>
+
+            <div class="thank-you" id="thank-you" tabindex="-1">
+              <h2>Thank you!</h2>
+              <p>We have your message and will reply within 2 working days.</p>
+              <p><small>(This is a prototype, so the message is not really sent.)</small></p>
+              <a href="index.html">Back to the home page</a>
+            </div>
+          </div>
+
+          <aside class="info-box">
+            <h2>Visit or call us</h2>
+            <dl>
+              <dt>Address</dt>
+              <dd>Calm Mind Hub<br>7 Kestrel Row, Hackney<br>London E8 2CM</dd>
+              <dt>Phone</dt>
+              <dd><a href="tel:02079460482">020 7946 0482</a></dd>
+              <dt>Text us</dt>
+              <dd><a href="sms:07700900318">07700 900 318</a></dd>
+              <dt>Email</dt>
+              <dd><a href="mailto:hello@calmmindhub.example">hello@calmmindhub.example</a></dd>
+              <dt>Opening times</dt>
+              <dd>Monday to Friday: 9am – 7pm<br>Saturday: 10am – 2pm<br>Sunday: closed</dd>
+              <dt>Getting here</dt>
+              <dd>Bus 14 and 22 stop outside. Step-free entrance, hearing loop and free blue badge parking.</dd>
+            </dl>
+            <div class="map" role="img" aria-label="Map placeholder for 7 Kestrel Row, Hackney">Map goes here<br>7 Kestrel Row, Hackney</div>
+          </aside>
+        </div>
+
+        <div class="section">
+          <h2>Questions people often ask</h2>
+          <details>
+            <summary>Do I need a referral from my doctor?</summary>
+            <p>No. Almost everything is open to everyone. Only "Couch to Woods" needs a GP referral.</p>
+          </details>
+          <details>
+            <summary>Does it cost anything?</summary>
+            <p>Most things are free. A few, like Moonlight Stretch, cost £2.</p>
+          </details>
+          <details>
+            <summary>I don't use the internet. Can I still book?</summary>
+            <p>Yes. Phone us, send a text or come to the front desk and a Lamplighter will book for you.</p>
+          </details>
+          <details>
+            <summary>Can I get information in my language?</summary>
+            <p>Yes. We can book an interpreter or give you translated leaflets. Just tell us when you book.</p>
+          </details>
+          <details>
+            <summary>How do I cancel a booking?</summary>
+            <p>Call or text us with your booking reference (it starts with "CMH-").</p>
+          </details>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2>Calm Mind Hub</h2>
+          <p>7 Kestrel Row, Hackney<br>London E8 2CM</p>
+          <p>Mon – Fri: 9am – 7pm<br>Saturday: 10am – 2pm</p>
+        </div>
+        <div>
+          <h2>Explore</h2>
+          <ul>
+            <li><a href="services.html">Our services</a></li>
+            <li><a href="events.html">What's on</a></li>
+            <li><a href="booking.html">Book a place</a></li>
+            <li><a href="news.html">Community stories</a></li>
+            <li><a href="contact.html">Contact us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Talk to us</h2>
+          <p>Phone: <a href="tel:02079460482">020 7946 0482</a><br>
+             Text: <a href="sms:07700900318">07700 900 318</a></p>
+          <p>In an emergency, always call <a href="tel:999">999</a>.</p>
+        </div>
+      </div>
+      <p class="footer-bottom">Calm Mind Hub is a fictional hub created as a student prototype for 505IT HCI and Web Development.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

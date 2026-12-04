@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="News and community stories from Calm Mind Hub, Hackney, London.">
+  <title>Stories and news | Calm Mind Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">
+        <span class="logo-name">Calm Mind Hub<span class="logo-small">Hackney, London</span></span>
+      </a>
+      <div class="header-buttons">
+        <button class="text-size-btn" id="text-size-btn" type="button" aria-pressed="false">A+<span class="sr-only"> Make text bigger</span></button>
+        <button class="theme-btn" id="theme-btn" type="button" title="Change colour theme: Light, Dark or Warm"><span class="sr-only">Colour theme: </span><span id="theme-name">Light</span></button>
+        <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="main-nav">
+          <span class="bars" aria-hidden="true"><span></span><span></span><span></span></span> Menu
+        </button>
+      </div>
+      <nav class="main-nav" id="main-nav" aria-label="Main menu">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="booking.html">Book a place</a></li>
+          <li><a href="news.html" class="current" aria-current="page">Stories</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="page-banner">
+      <img class="banner-photo" src="images/banner-news.jpg" alt="">
+      <div class="container">
+        <p class="breadcrumb"><a href="index.html">Home</a> › Stories</p>
+        <h1>Stories and news</h1>
+        <p>Real-life moments from our community, and the latest news from Calm Mind Hub. (Everyone on this page is fictional.)</p>
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="container">
+        <article class="featured">
+          <img class="featured-picture" src="images/rosalind.jpg" alt="An older woman out walking in a park">
+          <div>
+            <span class="tag">Community story</span>
+            <h2>"Saturday is my favourite day again"</h2>
+            <p class="date-text">Posted 21 November 2026</p>
+            <blockquote class="quote">I came for the walk. I stayed for the people.</blockquote>
+            <p>Rosalind, 74, had stopped going out after her hip operation. A neighbour pushed a Lantern Walk leaflet through her door.</p>
+            <div class="more-text" id="more-rosalind">
+              <p>"The first time, I nearly turned back at the bridge," Rosalind says. "But a walk leader called Dev walked next to me at my speed, and we just talked about gardening."</p>
+              <p>A year later, Rosalind has walked over 120km with the group. She now leads the "slow group" at the back, so that no new walker feels left behind.</p>
+            </div>
+            <button type="button" class="link-btn read-more-btn" aria-expanded="false" aria-controls="more-rosalind">Read the full story</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-cream">
+      <div class="container">
+        <div class="section-heading">
+          <h2>More stories and news</h2>
+        </div>
+
+        <div class="card-grid">
+          <article class="card">
+            <img class="card-photo" src="images/glow-room.jpg" alt="Two people holding mugs of hot chocolate">
+            <div class="card-body">
+              <span class="tag">News</span>
+              <h3>The Glow Room opens for winter</h3>
+              <p class="date-text">17 November 2026</p>
+              <p>From 1 December, our warm space is open every day we are open.</p>
+              <div class="more-text" id="more-glow">
+                <p>Free hot drinks, soup on Fridays, Wi-Fi and phone charging. No booking and no questions asked.</p>
+              </div>
+              <button type="button" class="link-btn read-more-btn" aria-expanded="false" aria-controls="more-glow">Read more</button>
+            </div>
+          </article>
+
+          <article class="card">
+            <img class="card-photo" src="images/kofi.jpg" alt="A young man talking with someone in a calm room">
+            <div class="card-body">
+              <span class="tag">Community story</span>
+              <h3>Kofi's story: asking for help early</h3>
+              <p class="date-text">9 November 2026</p>
+              <p>Kofi, 26, used The Quiet Room after a hard first year at a new job.</p>
+              <div class="more-text" id="more-kofi">
+                <p>"I thought you had to be in a really bad place to get help," says Kofi. "The listener showed me it's better to talk early."</p>
+                <p>Kofi now goes to Ember Circle every month and says it is "the calmest hour of my week".</p>
+              </div>
+              <button type="button" class="link-btn read-more-btn" aria-expanded="false" aria-controls="more-kofi">Read more</button>
+            </div>
+          </article>
+
+          <article class="card">
+            <img class="card-photo" src="images/volunteer.jpg" alt="Smiling volunteers sorting donated clothes together">
+            <div class="card-body">
+              <span class="tag">News</span>
+              <h3>Become a Lamplighter volunteer</h3>
+              <p class="date-text">2 November 2026</p>
+              <p>Can you give two hours a week? Welcome visitors, lead walks or help at Tech Tea Club.</p>
+              <div class="more-text" id="more-volunteer">
+                <p>Full training is given and travel costs are paid. <a href="contact.html">Contact us</a> and choose "Volunteering" in the form.</p>
+              </div>
+              <button type="button" class="link-btn read-more-btn" aria-expanded="false" aria-controls="more-volunteer">Read more</button>
+            </div>
+          </article>
+
+          <article class="card">
+            <img class="card-photo" src="images/nowak.jpg" alt="A family of four relaxing together at home">
+            <div class="card-body">
+              <span class="tag">Community story</span>
+              <h3>The Nowak family find their feet</h3>
+              <p class="date-text">25 October 2026</p>
+              <p>New to Hackney, the Nowak family made their first friends at Little Lanterns.</p>
+              <div class="more-text" id="more-nowak">
+                <p>"We didn't know a single person here," says dad Tomasz. "Now our twins ask every Wednesday if it's Lantern day."</p>
+              </div>
+              <button type="button" class="link-btn read-more-btn" aria-expanded="false" aria-controls="more-nowak">Read more</button>
+            </div>
+          </article>
+
+          <article class="card">
+            <img class="card-photo" src="images/tech-tea.jpg" alt="An older man getting help using a tablet">
+            <div class="card-body">
+              <span class="tag">News</span>
+              <h3>Tech Tea Club reaches 150 visitors</h3>
+              <p class="date-text">14 October 2026</p>
+              <p>Our volunteers have now helped 150 neighbours get online with confidence.</p>
+              <div class="more-text" id="more-tech">
+                <p>The most popular requests were video calls with family, booking doctor appointments and online shopping.</p>
+              </div>
+              <button type="button" class="link-btn read-more-btn" aria-expanded="false" aria-controls="more-tech">Read more</button>
+            </div>
+          </article>
+
+          <article class="card">
+            <img class="card-photo" src="images/long-table.jpg" alt="Friends sharing a meal around a table">
+            <div class="card-body">
+              <span class="tag">News</span>
+              <h3>The Long Table returns</h3>
+              <p class="date-text">1 October 2026</p>
+              <p>Our free winter feast is back on 19 December. Everyone is welcome.</p>
+              <div class="more-text" id="more-feast">
+                <p>Last year 96 people shared a meal. <a href="booking.html?event=feast-dec">Book your free seat</a> so we know how much food to cook.</p>
+              </div>
+              <button type="button" class="link-btn read-more-btn" aria-expanded="false" aria-controls="more-feast">Read more</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2>Calm Mind Hub</h2>
+          <p>7 Kestrel Row, Hackney<br>London E8 2CM</p>
+          <p>Mon – Fri: 9am – 7pm<br>Saturday: 10am – 2pm</p>
+        </div>
+        <div>
+          <h2>Explore</h2>
+          <ul>
+            <li><a href="services.html">Our services</a></li>
+            <li><a href="events.html">What's on</a></li>
+            <li><a href="booking.html">Book a place</a></li>
+            <li><a href="news.html">Community stories</a></li>
+            <li><a href="contact.html">Contact us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Talk to us</h2>
+          <p>Phone: <a href="tel:02079460482">020 7946 0482</a><br>
+             Text: <a href="sms:07700900318">07700 900 318</a></p>
+          <p>In an emergency, always call <a href="tel:999">999</a>.</p>
+        </div>
+      </div>
+      <p class="footer-bottom">Calm Mind Hub is a fictional hub created as a student prototype for 505IT HCI and Web Development.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

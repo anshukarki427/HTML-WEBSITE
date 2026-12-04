@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Events, workshops and activities at Calm Mind Hub, Hackney, London.">
+  <title>Events | Calm Mind Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">
+        <span class="logo-name">Calm Mind Hub<span class="logo-small">Hackney, London</span></span>
+      </a>
+      <div class="header-buttons">
+        <button class="text-size-btn" id="text-size-btn" type="button" aria-pressed="false">A+<span class="sr-only"> Make text bigger</span></button>
+        <button class="theme-btn" id="theme-btn" type="button" title="Change colour theme: Light, Dark or Warm"><span class="sr-only">Colour theme: </span><span id="theme-name">Light</span></button>
+        <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="main-nav">
+          <span class="bars" aria-hidden="true"><span></span><span></span><span></span></span> Menu
+        </button>
+      </div>
+      <nav class="main-nav" id="main-nav" aria-label="Main menu">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="events.html" class="current" aria-current="page">Events</a></li>
+          <li><a href="booking.html">Book a place</a></li>
+          <li><a href="news.html">Stories</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="page-banner">
+      <img class="banner-photo" src="images/banner-events.jpg" alt="">
+      <div class="container">
+        <p class="breadcrumb"><a href="index.html">Home</a> › Events</p>
+        <h1>What's on at Calm Mind Hub</h1>
+        <p>Choose a type of event, or press a yellow date on the calendar. Most events are free.</p>
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="container">
+
+        <div class="filters" role="group" aria-label="Show events by type">
+          <button type="button" class="filter-btn active" data-category="all" aria-pressed="true">All events</button>
+          <button type="button" class="filter-btn" data-category="mind" aria-pressed="false">Mind &amp; Mood</button>
+          <button type="button" class="filter-btn" data-category="move" aria-pressed="false">Moving Body</button>
+          <button type="button" class="filter-btn" data-category="family" aria-pressed="false">Family</button>
+          <button type="button" class="filter-btn" data-category="learn" aria-pressed="false">Learning</button>
+          <button type="button" class="filter-btn" data-category="social" aria-pressed="false">Social</button>
+        </div>
+
+        <div class="events-status">
+          <p id="event-message" aria-live="polite">Showing all 11 events.</p>
+          <button type="button" class="btn btn-small btn-outline" id="show-all-btn" style="display: none;">Show all dates</button>
+        </div>
+
+        <div class="events-layout">
+
+          <div class="calendar">
+            <p class="calendar-note calendar-help"><strong>How to use:</strong> yellow days have events. Press a yellow day and the list shows only that day. Press it again, or "Show all dates", to see everything.</p>
+
+            <div id="month-dec">
+              <div class="calendar-top">
+                <button type="button" class="month-btn" disabled aria-hidden="true" style="visibility: hidden;">‹</button>
+                <h2>December 2026</h2>
+                <button type="button" class="month-btn" id="next-month-btn" aria-label="Show January 2027">›</button>
+              </div>
+              <table>
+                <caption class="sr-only">December events calendar</caption>
+                <tr><th scope="col">Mon</th><th scope="col">Tue</th><th scope="col">Wed</th><th scope="col">Thu</th><th scope="col">Fri</th><th scope="col">Sat</th><th scope="col">Sun</th></tr>
+                <tr><td></td><td>1</td><td>2</td><td>3</td><td>4</td><td><button type="button" class="day-btn" aria-pressed="false" data-date="2026-12-05" aria-label="5 December, has events">5</button></td><td>6</td></tr>
+                <tr><td>7</td><td><button type="button" class="day-btn" aria-pressed="false" data-date="2026-12-08" aria-label="8 December, has events">8</button></td><td>9</td><td>10</td><td>11</td><td><button type="button" class="day-btn" aria-pressed="false" data-date="2026-12-12" aria-label="12 December, has events">12</button></td><td>13</td></tr>
+                <tr><td>14</td><td><button type="button" class="day-btn" aria-pressed="false" data-date="2026-12-15" aria-label="15 December, has events">15</button></td><td>16</td><td><button type="button" class="day-btn" aria-pressed="false" data-date="2026-12-17" aria-label="17 December, has events">17</button></td><td>18</td><td><button type="button" class="day-btn" aria-pressed="false" data-date="2026-12-19" aria-label="19 December, has events">19</button></td><td>20</td></tr>
+                <tr><td>21</td><td>22</td><td>23</td><td>24</td><td>25</td><td>26</td><td>27</td></tr>
+                <tr><td>28</td><td>29</td><td>30</td><td>31</td></tr>
+              </table>
+            </div>
+
+            <div id="month-jan" style="display: none;">
+              <div class="calendar-top">
+                <button type="button" class="month-btn" id="prev-month-btn" aria-label="Show December 2026">‹</button>
+                <h2>January 2027</h2>
+                <button type="button" class="month-btn" disabled aria-hidden="true" style="visibility: hidden;">›</button>
+              </div>
+              <table>
+                <caption class="sr-only">January events calendar</caption>
+                <tr><th scope="col">Mon</th><th scope="col">Tue</th><th scope="col">Wed</th><th scope="col">Thu</th><th scope="col">Fri</th><th scope="col">Sat</th><th scope="col">Sun</th></tr>
+                <tr><td></td><td></td><td></td><td></td><td>1</td><td>2</td><td>3</td></tr>
+                <tr><td>4</td><td>5</td><td>6</td><td><button type="button" class="day-btn" aria-pressed="false" data-date="2027-01-07" aria-label="7 January, has events">7</button></td><td>8</td><td>9</td><td>10</td></tr>
+                <tr><td>11</td><td><button type="button" class="day-btn" aria-pressed="false" data-date="2027-01-12" aria-label="12 January, has events">12</button></td><td>13</td><td>14</td><td>15</td><td><button type="button" class="day-btn" aria-pressed="false" data-date="2027-01-16" aria-label="16 January, has events">16</button></td><td>17</td></tr>
+                <tr><td>18</td><td>19</td><td>20</td><td>21</td><td>22</td><td><button type="button" class="day-btn" aria-pressed="false" data-date="2027-01-23" aria-label="23 January, has events">23</button></td><td>24</td></tr>
+                <tr><td>25</td><td>26</td><td><button type="button" class="day-btn" aria-pressed="false" data-date="2027-01-27" aria-label="27 January, has events">27</button></td><td>28</td><td>29</td><td>30</td><td>31</td></tr>
+              </table>
+            </div>
+
+          </div>
+
+          <div>
+            <article class="event-card" data-category="move" data-date="2026-12-05">
+              <div class="event-date bg-move"><span class="day">5</span><span class="month">Dec</span></div>
+              <div>
+                <span class="tag">Moving Body</span>
+                <h3>Lantern Walk: Riverside Loop</h3>
+                <p>Saturday 5 December 2026 · 10:00am – 11:30am<br>Meet at Springfield Park main gate · Free</p>
+                <p>A slow 3km walk along the River Lea. A "slow group" walks at the back, so nobody is left behind.</p>
+                <div class="event-bottom">
+                  <a class="btn btn-small" href="booking.html?event=walk-dec">Book a place<span class="sr-only"> on Lantern Walk: Riverside Loop</span></a>
+                  <span class="places">18 places left</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="event-card" data-category="mind" data-date="2026-12-08">
+              <div class="event-date bg-mind"><span class="day">8</span><span class="month">Dec</span></div>
+              <div>
+                <span class="tag">Mind &amp; Mood</span>
+                <h3>Untangle Your Worries</h3>
+                <p>Tuesday 8 December 2026 · 6:00pm – 7:30pm<br>The Snug (Room 2) · Free</p>
+                <p>Learn three simple ways to calm a busy mind. Run by a qualified wellbeing coach.</p>
+                <div class="event-bottom">
+                  <a class="btn btn-small" href="booking.html?event=worries-dec">Book a place<span class="sr-only"> on Untangle Your Worries</span></a>
+                  <span class="places few">Only 4 places left!</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="event-card" data-category="family" data-date="2026-12-12">
+              <div class="event-date bg-family"><span class="day">12</span><span class="month">Dec</span></div>
+              <div>
+                <span class="tag">Family</span>
+                <h3>Paper Lantern Making for Families</h3>
+                <p>Saturday 12 December 2026 · 10:00am – 12:00pm<br>The Big Room · Free</p>
+                <p>Make your own glowing paper lantern to take home. For children aged 4–11 with an adult. All materials provided.</p>
+                <div class="event-bottom">
+                  <a class="btn btn-small" href="booking.html?event=lanterns-dec">Book a place<span class="sr-only"> on Paper Lantern Making for Families</span></a>
+                  <span class="places">12 places left</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="event-card" data-category="learn" data-date="2026-12-15">
+              <div class="event-date bg-learn"><span class="day">15</span><span class="month">Dec</span></div>
+              <div>
+                <span class="tag">Learning</span>
+                <h3>Tech Tea Club</h3>
+                <p>Tuesday 15 December 2026 · 2:00pm – 4:00pm<br>The Reading Nook · Free</p>
+                <p>Bring your phone or tablet and your questions. Our volunteers will help, slowly and kindly.</p>
+                <div class="event-bottom">
+                  <a class="btn btn-small" href="booking.html?event=tech-dec">Book a place<span class="sr-only"> on Tech Tea Club</span></a>
+                  <span class="places">8 places left</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="event-card" data-category="move" data-date="2026-12-17">
+              <div class="event-date bg-move"><span class="day">17</span><span class="month">Dec</span></div>
+              <div>
+                <span class="tag">Moving Body</span>
+                <h3>Moonlight Stretch (chair yoga)</h3>
+                <p>Thursday 17 December 2026 · 11:00am – 12:00pm<br>The Studio · £2</p>
+                <p>Gentle stretching while sitting on a chair. Great for older adults and people with limited movement.</p>
+                <div class="event-bottom">
+                  <a class="btn btn-small" href="booking.html?event=stretch-dec">Book a place<span class="sr-only"> on Moonlight Stretch</span></a>
+                  <span class="places few">Only 2 places left!</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="event-card" data-category="social" data-date="2026-12-19">
+              <div class="event-date bg-social"><span class="day">19</span><span class="month">Dec</span></div>
+              <div>
+                <span class="tag">Social</span>
+                <h3>The Long Table Winter Feast</h3>
+                <p>Saturday 19 December 2026 · 12:30pm – 2:30pm<br>The Big Room · Free</p>
+                <p>One very long table, hot food and good company. Vegetarian, vegan and halal food available.</p>
+                <div class="event-bottom">
+                  <a class="btn btn-small" href="booking.html?event=feast-dec">Book a place<span class="sr-only"> at The Long Table Winter Feast</span></a>
+                  <span class="places">40 places left</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="event-card" data-category="family" data-date="2027-01-07">
+              <div class="event-date bg-family"><span class="day">7</span><span class="month">Jan</span></div>
+              <div>
+                <span class="tag">Family</span>
+                <h3>Ember Circle for Carers</h3>
+                <p>Thursday 7 January 2027 · 1:00pm – 2:30pm<br>The Snug (Room 2) · Free</p>
+                <p>A calm space for unpaid carers to share, rest and get advice.</p>
+                <div class="event-bottom">
+                  <a class="btn btn-small" href="booking.html?event=carers-jan">Book a place<span class="sr-only"> at Ember Circle for Carers</span></a>
+                  <span class="places">10 places left</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="event-card" data-category="mind" data-date="2027-01-12">
+              <div class="event-date bg-mind"><span class="day">12</span><span class="month">Jan</span></div>
+              <div>
+                <span class="tag">Mind &amp; Mood</span>
+                <h3>Fresh Start Journal Workshop</h3>
+                <p>Tuesday 12 January 2027 · 6:00pm – 7:30pm<br>The Reading Nook · Free</p>
+                <p>Start the year gently. Make a simple journal and learn easy writing habits that lift your mood.</p>
+                <div class="event-bottom">
+                  <a class="btn btn-small" href="booking.html?event=journal-jan">Book a place<span class="sr-only"> at Fresh Start Journal Workshop</span></a>
+                  <span class="places">15 places left</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="event-card" data-category="learn" data-date="2027-01-16">
+              <div class="event-date bg-learn"><span class="day">16</span><span class="month">Jan</span></div>
+              <div>
+                <span class="tag">Learning</span>
+                <h3>Hearth Kitchen: Five-Pound Feasts</h3>
+                <p>Saturday 16 January 2027 · 10:30am – 12:30pm<br>The Hearth Kitchen · Free</p>
+                <p>Cook three tasty, healthy meals for under £5 and take the recipe cards home.</p>
+                <div class="event-bottom">
+                  <a class="btn btn-small" href="booking.html?event=kitchen-jan">Book a place<span class="sr-only"> at Hearth Kitchen</span></a>
+                  <span class="places few">Only 5 places left!</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="event-card" data-category="move" data-date="2027-01-23">
+              <div class="event-date bg-move"><span class="day">23</span><span class="month">Jan</span></div>
+              <div>
+                <span class="tag">Moving Body</span>
+                <h3>Lantern Walk: Hackney Marshes</h3>
+                <p>Saturday 23 January 2027 · 10:00am – 11:30am<br>Meet at the Hackney Marshes Centre · Free</p>
+                <p>A winter woodland walk with a hot chocolate stop half way.</p>
+                <div class="event-bottom">
+                  <a class="btn btn-small" href="booking.html?event=walk-jan">Book a place<span class="sr-only"> on Lantern Walk: Hackney Marshes</span></a>
+                  <span class="places">20 places left</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="event-card" data-category="social" data-date="2027-01-27">
+              <div class="event-date bg-social"><span class="day">27</span><span class="month">Jan</span></div>
+              <div>
+                <span class="tag">Social</span>
+                <h3>Spark Youth Night (ages 13–18)</h3>
+                <p>Wednesday 27 January 2027 · 4:30pm – 6:00pm<br>The Den · Free</p>
+                <p>Games, music, snacks and a calm space to chat. Run by trained youth workers.</p>
+                <div class="event-bottom">
+                  <a class="btn btn-small" href="booking.html?event=youth-jan">Book a place<span class="sr-only"> at Spark Youth Night</span></a>
+                  <span class="places">14 places left</span>
+                </div>
+              </div>
+            </article>
+
+            <p class="no-results" id="no-results">No events match your choice. Try "All events" or another date.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2>Calm Mind Hub</h2>
+          <p>7 Kestrel Row, Hackney<br>London E8 2CM</p>
+          <p>Mon – Fri: 9am – 7pm<br>Saturday: 10am – 2pm</p>
+        </div>
+        <div>
+          <h2>Explore</h2>
+          <ul>
+            <li><a href="services.html">Our services</a></li>
+            <li><a href="events.html">What's on</a></li>
+            <li><a href="booking.html">Book a place</a></li>
+            <li><a href="news.html">Community stories</a></li>
+            <li><a href="contact.html">Contact us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Talk to us</h2>
+          <p>Phone: <a href="tel:02079460482">020 7946 0482</a><br>
+             Text: <a href="sms:07700900318">07700 900 318</a></p>
+          <p>In an emergency, always call <a href="tel:999">999</a>.</p>
+        </div>
+      </div>
+      <p class="footer-bottom">Calm Mind Hub is a fictional hub created as a student prototype for 505IT HCI and Web Development.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/events.js"></script>
+</body>
+</html>

@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="All the wellbeing services at Calm Mind Hub, Hackney, London.">
+  <title>Services | Calm Mind Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">
+        <span class="logo-name">Calm Mind Hub<span class="logo-small">Hackney, London</span></span>
+      </a>
+      <div class="header-buttons">
+        <button class="text-size-btn" id="text-size-btn" type="button" aria-pressed="false">A+<span class="sr-only"> Make text bigger</span></button>
+        <button class="theme-btn" id="theme-btn" type="button" title="Change colour theme: Light, Dark or Warm"><span class="sr-only">Colour theme: </span><span id="theme-name">Light</span></button>
+        <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="main-nav">
+          <span class="bars" aria-hidden="true"><span></span><span></span><span></span></span> Menu
+        </button>
+      </div>
+      <nav class="main-nav" id="main-nav" aria-label="Main menu">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html" class="current" aria-current="page">Services</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="booking.html">Book a place</a></li>
+          <li><a href="news.html">Stories</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="page-banner">
+      <img class="banner-photo" src="images/banner-services.jpg" alt="">
+      <div class="container">
+        <p class="breadcrumb"><a href="index.html">Home</a> › Services</p>
+        <h1>Our services</h1>
+        <p>See the full list of services below, or press a topic to open it and read more.</p>
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="container">
+
+        <div class="search-box">
+          <label for="search-input">Search for a service</label>
+          <span class="hint" id="search-hint">Try words like "worry", "walk", "children" or "money".</span>
+          <div class="search-row">
+            <input type="text" id="search-input" aria-describedby="search-hint">
+            <button type="button" class="btn btn-small" id="open-all-btn">Open all</button>
+            <button type="button" class="btn btn-small btn-outline" id="close-all-btn">Close all</button>
+          </div>
+          <p id="search-message" aria-live="polite"></p>
+        </div>
+
+        <nav class="glance" aria-labelledby="glance-title">
+          <h2 id="glance-title">All services at a glance</h2>
+          <p class="hint">Press a name to jump straight to it.</p>
+          <div class="glance-grid">
+            <div class="glance-group">
+              <h3>Mind &amp; Mood</h3>
+              <ul>
+                <li><a href="#svc-the-quiet-room" class="glance-link">The Quiet Room</a></li>
+                <li><a href="#svc-untangle-your-worries-workshop" class="glance-link">Untangle Your Worries workshop</a></li>
+                <li><a href="#svc-ember-circle" class="glance-link">Ember Circle</a></li>
+              </ul>
+            </div>
+            <div class="glance-group">
+              <h3>Moving Body</h3>
+              <ul>
+                <li><a href="#svc-lantern-walks" class="glance-link">Lantern Walks</a></li>
+                <li><a href="#svc-moonlight-stretch" class="glance-link">Moonlight Stretch</a></li>
+                <li><a href="#svc-couch-to-woods" class="glance-link">Couch to Woods</a></li>
+              </ul>
+            </div>
+            <div class="glance-group">
+              <h3>Supported Family</h3>
+              <ul>
+                <li><a href="#svc-little-lanterns-play-mornings" class="glance-link">Little Lanterns play mornings</a></li>
+                <li><a href="#svc-parent-chat" class="glance-link">Parent Chat</a></li>
+                <li><a href="#svc-ember-circle-for-carers" class="glance-link">Ember Circle for Carers</a></li>
+              </ul>
+            </div>
+            <div class="glance-group">
+              <h3>Money and home</h3>
+              <ul>
+                <li><a href="#svc-money-compass" class="glance-link">Money Compass</a></li>
+                <li><a href="#svc-the-glow-room" class="glance-link">The Glow Room (warm space)</a></li>
+              </ul>
+            </div>
+            <div class="glance-group">
+              <h3>Learn something new</h3>
+              <ul>
+                <li><a href="#svc-tech-tea-club" class="glance-link">Tech Tea Club</a></li>
+                <li><a href="#svc-hearth-kitchen" class="glance-link">Hearth Kitchen</a></li>
+              </ul>
+            </div>
+          </div>
+        </nav>
+
+        <div class="accordion-item" id="mind">
+          <h2>
+            <button class="accordion-btn" type="button" aria-expanded="false" aria-controls="panel-mind">
+              Mind &amp; Mood
+              <span class="sign" aria-hidden="true">+</span>
+            </button>
+          </h2>
+          <div class="accordion-panel" id="panel-mind">
+            <div class="service" id="svc-the-quiet-room" tabindex="-1">
+              <h3>The Quiet Room</h3>
+              <p>A free, private chat with a trained listener when things feel too much. Up to 6 sessions.</p>
+              <ul><li><b>Who:</b> Adults 18+</li><li><b>When:</b> Mon – Fri, by appointment</li><li><b>How:</b> <a href="contact.html">Ask us to book you in</a></li></ul>
+            </div>
+            <div class="service" id="svc-untangle-your-worries-workshop" tabindex="-1">
+              <h3>Untangle Your Worries workshop</h3>
+              <p>A relaxed group class with simple ways to deal with worry and stress. You don't have to speak.</p>
+              <ul><li><b>Who:</b> Anyone 16+</li><li><b>When:</b> Tuesday evenings</li><li><b>How:</b> <a href="events.html">Book on the events page</a></li></ul>
+            </div>
+            <div class="service" id="svc-ember-circle" tabindex="-1">
+              <h3>Ember Circle</h3>
+              <p>A peer support group where people share what helps them, led by trained volunteers.</p>
+              <ul><li><b>Who:</b> Adults 18+</li><li><b>When:</b> Thursdays, 6pm</li><li><b>How:</b> Just drop in</li></ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item" id="move">
+          <h2>
+            <button class="accordion-btn" type="button" aria-expanded="false" aria-controls="panel-move">
+              Moving Body
+              <span class="sign" aria-hidden="true">+</span>
+            </button>
+          </h2>
+          <div class="accordion-panel" id="panel-move">
+            <div class="service" id="svc-lantern-walks" tabindex="-1">
+              <h3>Lantern Walks</h3>
+              <p>Slow, guided walks of about 3km along the River Lea and across Hackney Marshes. A "slow group" always walks at the back.</p>
+              <ul><li><b>Who:</b> All ages and abilities</li><li><b>When:</b> Saturdays, 10am</li><li><b>How:</b> <a href="events.html">Book on the events page</a></li></ul>
+            </div>
+            <div class="service" id="svc-moonlight-stretch" tabindex="-1">
+              <h3>Moonlight Stretch</h3>
+              <p>Gentle yoga done sitting on a chair. Good for balance, joints and sleep.</p>
+              <ul><li><b>Who:</b> Older adults, people with limited mobility</li><li><b>When:</b> Thursdays, 11am</li><li><b>Cost:</b> £2</li></ul>
+            </div>
+            <div class="service" id="svc-couch-to-woods" tabindex="-1">
+              <h3>Couch to Woods</h3>
+              <p>A 10-week plan to help you get more active, if your doctor refers you.</p>
+              <ul><li><b>Who:</b> Adults with a health condition</li><li><b>How:</b> Ask your GP</li></ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item" id="family">
+          <h2>
+            <button class="accordion-btn" type="button" aria-expanded="false" aria-controls="panel-family">
+              Supported Family
+              <span class="sign" aria-hidden="true">+</span>
+            </button>
+          </h2>
+          <div class="accordion-panel" id="panel-family">
+            <div class="service" id="svc-little-lanterns-play-mornings" tabindex="-1">
+              <h3>Little Lanterns play mornings</h3>
+              <p>Messy play, songs and stories for young children, with a cuppa for the grown-ups.</p>
+              <ul><li><b>Who:</b> Children 0–5 with an adult</li><li><b>When:</b> Wednesdays, 9:30am</li><li><b>How:</b> Drop in</li></ul>
+            </div>
+            <div class="service" id="svc-parent-chat" tabindex="-1">
+              <h3>Parent Chat</h3>
+              <p>Friendly advice about sleep, behaviour and school from a family support worker.</p>
+              <ul><li><b>Who:</b> Parents and carers of children 0–16</li><li><b>When:</b> Mondays, 1pm – 3pm</li></ul>
+            </div>
+            <div class="service" id="svc-ember-circle-for-carers" tabindex="-1">
+              <h3>Ember Circle for Carers</h3>
+              <p>A monthly meet-up for people who look after a family member or friend.</p>
+              <ul><li><b>Who:</b> Unpaid carers</li><li><b>When:</b> First Thursday of the month</li><li><b>How:</b> <a href="events.html">Book on the events page</a></li></ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item" id="money">
+          <h2>
+            <button class="accordion-btn" type="button" aria-expanded="false" aria-controls="panel-money">
+              Money and home
+              <span class="sign" aria-hidden="true">+</span>
+            </button>
+          </h2>
+          <div class="accordion-panel" id="panel-money">
+            <div class="service" id="svc-money-compass" tabindex="-1">
+              <h3>Money Compass</h3>
+              <p>Free and private help with benefits, bills and debt from a trained adviser.</p>
+              <ul><li><b>Who:</b> Everyone</li><li><b>When:</b> Wednesdays and Fridays</li><li><b>How:</b> <a href="contact.html">Book by phone</a></li></ul>
+            </div>
+            <div class="service" id="svc-the-glow-room" tabindex="-1">
+              <h3>The Glow Room (warm space)</h3>
+              <p>A warm room with free hot drinks, Wi-Fi and phone charging all winter.</p>
+              <ul><li><b>Who:</b> Everyone</li><li><b>When:</b> All opening hours</li><li><b>How:</b> Just come in</li></ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item" id="learn">
+          <h2>
+            <button class="accordion-btn" type="button" aria-expanded="false" aria-controls="panel-learn">
+              Learn something new
+              <span class="sign" aria-hidden="true">+</span>
+            </button>
+          </h2>
+          <div class="accordion-panel" id="panel-learn">
+            <div class="service" id="svc-tech-tea-club" tabindex="-1">
+              <h3>Tech Tea Club</h3>
+              <p>Patient, one-to-one help with phones, tablets, emails and video calls, with tea and biscuits.</p>
+              <ul><li><b>Who:</b> Anyone who wants help with technology</li><li><b>When:</b> Tuesday afternoons</li></ul>
+            </div>
+            <div class="service" id="svc-hearth-kitchen" tabindex="-1">
+              <h3>Hearth Kitchen</h3>
+              <p>Learn to cook healthy meals for a family for under £5.</p>
+              <ul><li><b>Who:</b> Adults 16+</li><li><b>When:</b> One Saturday each month</li></ul>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2>Calm Mind Hub</h2>
+          <p>7 Kestrel Row, Hackney<br>London E8 2CM</p>
+          <p>Mon – Fri: 9am – 7pm<br>Saturday: 10am – 2pm</p>
+        </div>
+        <div>
+          <h2>Explore</h2>
+          <ul>
+            <li><a href="services.html">Our services</a></li>
+            <li><a href="events.html">What's on</a></li>
+            <li><a href="booking.html">Book a place</a></li>
+            <li><a href="news.html">Community stories</a></li>
+            <li><a href="contact.html">Contact us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Talk to us</h2>
+          <p>Phone: <a href="tel:02079460482">020 7946 0482</a><br>
+             Text: <a href="sms:07700900318">07700 900 318</a></p>
+          <p>In an emergency, always call <a href="tel:999">999</a>.</p>
+        </div>
+      </div>
+      <p class="footer-bottom">Calm Mind Hub is a fictional hub created as a student prototype for 505IT HCI and Web Development.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/services.js"></script>
+</body>
+</html>
